@@ -1,9 +1,7 @@
-📊 Iniciei minha jornada no Power BI desenvolvendo este Dashboard!
-O que antes eram apenas dados brutos no Excel, transformei em uma ferramenta estratégica de visualização.
-Para chegar nesse resultado, apliquei o processo de ETL (Extração, Tratamento e Carga), utilizando o Power Query para sanear as informações e garantir que cada filtro e KPI fosse 100% preciso.
+# 📊 Power BI Dashboard
 
-Foquei em criar um layout limpo e funcional, eliminando ruídos visuais para que a leitura dos dados seja imediata.
-Como Analista de Infraestrutura, entendo que a clareza nas métricas é o que define o sucesso de uma operação,
-seja monitorando vendas ou a disponibilidade de um servidor.
+I started my Power BI journey by developing this dashboard. What used to be raw Excel data became a strategic visualization tool. To achieve this result, I applied the ETL (Extract, Transform, and Load) process, using Power Query to clean the information and ensure that every filter and KPI was 100% accurate.
 
-Este é o meu primeiro passo no mundo do Business Intelligence, unindo tecnologia e análise para gerar valor real! 
+I focused on creating a clean and functional layout, eliminating visual noise so data can be understood immediately. As an Infrastructure Analyst, I understand that clarity in metrics defines the success of an operation, whether monitoring sales or server availability.
+
+This is my first step into the world of Business Intelligence, combining technology and analysis to generate real value!
